@@ -1,0 +1,5 @@
+metric,definition,r,low,high,n,bootstrap_resamples,bootstrap_seed,bootstrap_block_weeks
+usd,USD Brent vs Nifty 500,0.1162871293803576,-0.12162258599870282,0.3341339385616696,557,5000,42,4
+inr,INR Brent vs Nifty 500,0.08199481949453959,-0.153326980796717,0.3037381356912936,557,5000,42,4
+gap,Nifty 500 absolute correlation with INR Brent minus that with USD Brent,-0.03429230988581801,-0.04165834643260743,0.03868896001880081,557,5000,42,4
+indexDiff,INR Brent correlation with Nifty 500 minus that with Nifty 50,-0.0022744484500282075,-0.023972858224304637,0.019157204691340135,557,5000,42,4

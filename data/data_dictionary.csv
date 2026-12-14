@@ -1,0 +1,14 @@
+field,source,unit,derivation
+date_ist,All four source calendars,ISO date,Common source observation date used as the Indian session date
+nifty_close_ist,NSE regular session convention,ISO datetime +05:30,Regular 15:30 IST close convention. The source exports omit special-session clock times.
+brent_source_date,EIA RBRTE workbook,source calendar date,Latest source date strictly earlier than date_ist
+fx_source_date,DEXINUS,source calendar date,Latest source date strictly earlier than date_ist
+brent_usd,EIA RBRTE workbook,USD/barrel,Official level on brent_source_date
+usd_inr,DEXINUS,INR/USD,Official level on fx_source_date
+brent_inr,Derived,INR/barrel,brent_usd multiplied by usd_inr
+nifty_50,NSE Indices NIFTY 50,index points,Price index close on date_ist
+nifty_500,NSE Indices NIFTY 500,index points,Price index close on date_ist
+outlier_fields,Derived from raw series,field names,Pipe-delimited inputs retained when the raw log change is over 8 scaled MADs from its median. See flagged_observations.csv.
+same_date_brent_usd,EIA RBRTE workbook,USD/barrel,Level on date_ist for timing comparison only
+same_date_usd_inr,DEXINUS,INR/USD,Level on date_ist for timing comparison only
+same_date_brent_inr,Derived,INR/barrel,Product of the same-date Brent and FX levels for timing comparison only

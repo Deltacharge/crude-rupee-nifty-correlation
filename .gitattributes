@@ -1,0 +1,9 @@
+* text=auto
+
+# Keep source checksums and exported tables identical on every platform.
+data/raw/** -text
+data/**/*.csv -text
+*.png binary
+*.pptx binary
+*.pdf binary
+*.xls binary

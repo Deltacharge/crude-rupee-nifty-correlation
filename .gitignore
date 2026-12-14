@@ -1,0 +1,36 @@
+# Local environments and tool state
+.runtime/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.github/modernize/.runtime/
+.codex/
+.aws/
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
+.~lock.*#
+
+# Build outputs. The standalone dashboard in deliverables/ is required.
+web/node_modules/
+web/dist/
+
+# Personal preparation, recording and packaging
+/learning/
+/PREPARE.md
+/Presentation_guide.pdf
+/presenter/
+/email_attachments/
+*.zip
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.m4a
+*.wav
